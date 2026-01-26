@@ -1,0 +1,10 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Test object of type DESD",
+    "originalLanguage": "en"
+  },
+  "generalInformation": {
+    "defaultRemoteSchemaName": "REMOTE_SCHEMA"
+  }
+}
